@@ -1,0 +1,16 @@
+E:\BackEnd\Ass2\Assigment2\Assigment2\bin\Debug\net10.0\Assigment2.exe
+E:\BackEnd\Ass2\Assigment2\Assigment2\bin\Debug\net10.0\Assigment2.deps.json
+E:\BackEnd\Ass2\Assigment2\Assigment2\bin\Debug\net10.0\Assigment2.runtimeconfig.json
+E:\BackEnd\Ass2\Assigment2\Assigment2\bin\Debug\net10.0\Assigment2.runtimeconfig.dev.json
+E:\BackEnd\Ass2\Assigment2\Assigment2\bin\Debug\net10.0\Assigment2.dll
+E:\BackEnd\Ass2\Assigment2\Assigment2\bin\Debug\net10.0\Assigment2.pdb
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\Assigment2.GeneratedMSBuildEditorConfig.editorconfig
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\Assigment2.AssemblyInfoInputs.cache
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\Assigment2.AssemblyInfo.cs
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\Assigment2.csproj.CoreCompileInputs.cache
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\Assigment2.dll
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\refint\Assigment2.dll
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\Assigment2.pdb
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\Assigment2.genruntimeconfig.cache
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\ref\Assigment2.dll
+E:\BackEnd\Ass2\Assigment2\Assigment2\obj\Debug\net10.0\Assigment2.csproj.Up2Date
